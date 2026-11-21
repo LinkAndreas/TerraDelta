@@ -26,6 +26,10 @@ exists.
 
 ## [Unreleased]
 
+_Nothing yet._
+
+## [1.9.0] — 2026-11-21
+
 - Legal: Add a Legal Notice (Impressum) and a Privacy Policy in German and English at /imprint/ and /privacy/, linked from the footer.
 - Release Notes: On iPhone, scrolling the release notes now scrolls the list inside the dialog instead of the page behind it.
 - German: Address users informally (du) throughout, and drop the hints about a server-side API key, since analyses run with your own key.
