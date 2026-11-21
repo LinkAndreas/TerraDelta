@@ -1,0 +1,170 @@
+<p class="intro">
+  TerraDelta is developed and operated by <strong>{{developerName}}</strong> (“we”). This Privacy Policy explains
+  which personal data is processed when you use the TerraDelta web app at terra.linkandreas.de, in accordance
+  with the General Data Protection Regulation (GDPR).
+</p>
+
+<p class="summary">
+  <strong>In short:</strong> TerraDelta has no account, sets no cookies and uses no analytics or tracking. Your
+  aerial images are aligned and split into image sections in your browser. Only when you start the analysis are
+  these sections sent through our server to Anthropic’s AI (Claude) in the USA. Before that, our server converts
+  TIFF files into a format your browser can display. Our server stores neither your images nor the results.
+</p>
+
+<h2 id="controller">1. Controller</h2>
+<p>
+  The controller responsible for the processing of personal data described in this policy is:<br />
+  {{developerBlock}}
+</p>
+
+<h2 id="no-collection">2. No account, no cookies, no tracking</h2>
+<ul>
+  <li>TerraDelta neither requires nor offers a user account and never asks for your name, email address or other contact details.</li>
+  <li>The website sets no cookies.</li>
+  <li>It contains no advertising and no analytics, tracking or profiling tools.</li>
+  <li>The image processing library (OpenCV), the sample images and all other files are served from our own server, and the website uses your device’s fonts; your browser loads nothing from third-party servers such as font, map or script CDNs.</li>
+</ul>
+
+<h2 id="hosting">3. Hosting and delivery of the website</h2>
+<p>
+  The website runs on a virtual server that we rent from Hostinger (Hostinger International Ltd., 61 Lordou Vironos
+  Street, 6023 Larnaca, Cyprus); the server is located in Frankfurt, Germany. It is delivered through the network of
+  Cloudflare (Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA): every request to
+  terra.linkandreas.de passes through Cloudflare, which provides the encrypted HTTPS connection, forwards the
+  request to our server through a secure tunnel and protects it against attacks and overload. This also applies to
+  the images and image sections your browser sends to our server for conversion and analysis (sections 5 and 6).
+</p>
+<p>
+  When you open the website, your browser necessarily transmits technical information, such as your IP address, the
+  date and time of the request, the page or file requested, the referring page and your browser type and version.
+  This information is processed by Cloudflare and our server only to deliver the website and to keep it secure and
+  stable (Art. 6(1)(f) GDPR; our legitimate interest is a secure, working website). The TerraDelta server does not
+  write access logs. Cloudflare processes the connection data to deliver and protect the website and may also ask
+  your browser to report failed connections to it (Network Error Logging).
+</p>
+<p>
+  Cloudflare’s Email Obfuscation is active for the linkandreas.de domain: to protect email addresses from spam
+  bots, Cloudflare rewrites the email links on our pages as they are delivered, and a small Cloudflare script, served
+  from the same address as the page, decodes them again in your browser. This processes no personal data beyond the
+  connection data described above.
+</p>
+
+<h2 id="browser">4. What stays in your browser</h2>
+<p>Much of TerraDelta’s processing happens <strong>locally in your browser</strong>:</p>
+<ul>
+  <li><strong>Images:</strong> JPEG, PNG and other image files you add are opened directly in your browser and are not uploaded (for TIFF files, see section 5). Aligning the two images with each other and splitting them into image sections also happens in your browser. The images are kept only in your browser’s memory and are gone when you reload or close the page.</li>
+  <li><strong>Search area and DIM points:</strong> A search area you draw and DIM points you enter or import from a CSV file are processed in your browser. Only the descriptions and remarks of the points are included in the analysis as hints (section 6), not their coordinates.</li>
+  <li><strong>Report and export:</strong> Results, the report and exports (such as PDF, Excel, CSV, KML or ZIP) are created in your browser and saved directly to your device.</li>
+  <li><strong>Settings:</strong> The selected provider and model, your Anthropic API key, the currency of the cost estimate, the analysis depth, the language, your light or dark theme and whether you have seen the introduction are saved in your browser’s local storage (localStorage), so that they are still there on your next visit. The API key is stored there unencrypted, so only use TerraDelta on a device you trust.</li>
+  <li><strong>Language:</strong> If you open the Legal Notice or this policy without a language in the address, the page reads your saved language or your browser’s language setting to forward you to the matching language version; nothing is stored or transmitted in the process.</li>
+</ul>
+<p>
+  The data in local storage is not transmitted to us, and we have no access to it; only the API key is sent along
+  for the analysis (section 6). Saving to local storage is strictly necessary to provide the app you use with your
+  settings (§ 25(2) no. 2 TDDDG). You can delete it at any time by removing this site’s data in your browser
+  settings.
+</p>
+
+<h2 id="tiff">5. Conversion of TIFF and GeoTIFF files</h2>
+<p>
+  Many browsers cannot display TIFF files. When you add a TIFF or GeoTIFF file, your browser sends the complete file
+  (up to 150 MB) to our server. It converts the file into a JPEG image of at most 3000 pixels per side, reads the
+  georeferencing of GeoTIFFs (coordinate system and extent) and sends both back to your browser. The file is
+  processed only in the server’s memory, is not written to disk and is discarded when the request ends. If the
+  conversion fails, your browser tries to open the file itself. We process the file only to display it to you in
+  TerraDelta (Art. 6(1)(b) GDPR).
+</p>
+
+<h2 id="analysis">6. AI analysis with Anthropic’s Claude</h2>
+<p>
+  Changes are detected by Anthropic’s AI model Claude. For this, you enter your own Anthropic API key in the
+  settings. When you click “Detect changes”, your browser sends one request per image area to our server, and
+  our server forwards it to Anthropic’s application programming interface (API). Each request contains:
+</p>
+<ul>
+  <li><strong>Image sections:</strong> the same section of both images, aligned with each other and downscaled, as JPEG images; in the second step, an enlarged section around each change found.</li>
+  <li><strong>Analysis details:</strong> the selected model, the analysis depth, the language of the results, whether vegetation should be included, the descriptions and remarks of the DIM points in this area and, in the second step, the type, description and position of the change to be checked.</li>
+  <li><strong>Your API key</strong>.</li>
+</ul>
+<p>
+  Our server returns Anthropic’s response to your browser and stores neither the image sections nor the results nor
+  your API key. So that the settings can show the available models, our server also requests them from Anthropic
+  when you open the app and after every change of the key; this request contains only the API key.
+</p>
+<p>
+  The requests run through your Anthropic account. Your contracting party is Anthropic Ireland, Limited if you reside
+  in the European Economic Area, Switzerland or the UK, and Anthropic, PBC (USA) otherwise. Anthropic processes the
+  data under your agreement with Anthropic and its
+  <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>. We ourselves have no contract with Anthropic;
+  our server only forwards your requests.
+  Aerial images can contain personal data, such as plots and buildings that can be attributed to a person; so only
+  upload images you are allowed to use for this purpose.
+</p>
+<p>
+  We process this data only to carry out the analysis you started (Art. 6(1)(b) GDPR).
+</p>
+
+<h2 id="email">7. Contact by email</h2>
+<p>
+  If you write to us by email, we process your email address, your message and the information it contains only to
+  answer your enquiry (Art. 6(1)(b) and (f) GDPR) and delete them as soon as they are no longer needed.
+</p>
+
+<h2 id="recipients">8. Recipients and service providers</h2>
+<p>
+  We do not sell, rent or share personal data. The following service providers process data:
+</p>
+<ul>
+  <li><strong>Hostinger</strong> – operation of the virtual server (section 3).</li>
+  <li><strong>Cloudflare</strong> – delivery and protection of the website (section 3).</li>
+  <li><strong>Anthropic</strong> – AI analysis of the image sections through your own Anthropic account (section 6).</li>
+</ul>
+
+<h2 id="transfers">9. Transfers to third countries</h2>
+<p>
+  Cloudflare, Inc. is based in the USA, so personal data may be processed there; as Cloudflare operates a global
+  network, connection data may also be processed in other countries outside the European Economic Area. Cloudflare
+  is certified under the EU–U.S. Data Privacy Framework, for which the European Commission has adopted an adequacy
+  decision (Art. 45 GDPR).
+</p>
+<p>
+  Anthropic may process the image sections and details from section 6 in the USA. Anthropic is not certified under
+  the EU–U.S. Data Privacy Framework. The transfer is based on your agreement with Anthropic, which provides for the
+  European Commission’s Standard Contractual Clauses (Art. 46(2)(c) GDPR).
+</p>
+
+<h2 id="retention">10. Retention</h2>
+<ul>
+  <li>Data in your browser’s local storage stays on your device until you delete it.</li>
+  <li>Our server keeps TIFF files, image sections, results and API keys in memory only for the duration of the respective request.</li>
+  <li>How long Anthropic retains requests to its API is governed by Anthropic’s terms.</li>
+  <li>We delete emails once your enquiry has been dealt with, unless statutory retention obligations apply.</li>
+</ul>
+
+<h2 id="rights">11. Your rights</h2>
+<p>
+  Under the GDPR, you have the right of access (Art. 15), rectification (Art. 16), erasure (Art. 17), restriction of
+  processing (Art. 18), data portability (Art. 20) and to object to processing based on legitimate interests
+  (Art. 21). Simply contact us to exercise them. As TerraDelta keeps your settings on your device, you can view and
+  delete them there yourself at any time.
+</p>
+
+<h2 id="authority">12. Right to lodge a complaint</h2>
+<p>
+  You have the right to lodge a complaint with a data protection supervisory authority (Art. 77 GDPR), in particular
+  in the EU member state of your habitual residence or place of work. The authority responsible for us is the
+  Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg (State Commissioner for Data
+  Protection and Freedom of Information of Baden-Württemberg), Lautenschlagerstraße 20, 70173 Stuttgart, Germany.
+</p>
+
+<h2 id="changes">13. Changes to this policy</h2>
+<p>
+  We may update this Privacy Policy when TerraDelta or legal requirements change. The current version is always
+  published on this page, with its effective date at the top.
+</p>
+
+<h2 id="contact">14. Contact</h2>
+<p>
+  If you have any questions about data protection or this policy, you can reach us at
+  <a href="mailto:{{privacyEmail}}">{{privacyEmail}}</a>.
+</p>

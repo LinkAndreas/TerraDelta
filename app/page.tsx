@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { SOURCE_URL } from "@/lib/site";
 import UploadZone, { type UploadMeta } from "@/components/UploadZone";
 import CompareView from "@/components/CompareView";
 import AnalysisPreview from "@/components/AnalysisPreview";
@@ -584,7 +585,7 @@ export default function Home() {
           // call doesn't leave a stale highlight.
           setPreviewActiveLabels((prev) => new Set(prev).add(tile.label));
           try {
-            const res = await fetch("/api/analyze", {
+            const res = await fetch("/api/analyze/", {
               method: "POST",
               headers: { "Content-Type": "application/json" },
               body: JSON.stringify({
@@ -701,7 +702,7 @@ export default function Home() {
           4,
           async (chg, i) => {
             try {
-              const res = await fetch("/api/analyze", {
+              const res = await fetch("/api/analyze/", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify({
@@ -1387,6 +1388,11 @@ export default function Home() {
           >
             v{APP_VERSION}
           </button>
+          <nav aria-label={t("footer.legal")} className="row footer-legal">
+            <a href={`/imprint/${lang}/`}>{t("footer.imprint")}</a>
+            <a href={`/privacy/${lang}/`}>{t("footer.privacy")}</a>
+            <a href={SOURCE_URL} target="_blank" rel="noopener">{t("footer.source")}</a>
+          </nav>
           {t("footer.copyright", { year: new Date().getFullYear() })}
         </span>
       </footer>

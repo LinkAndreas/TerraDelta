@@ -87,7 +87,7 @@ export default function UploadZone({ label, sublabel, url, onFile, disabled = fa
         try {
           const form = new FormData();
           form.append("file", blob, file.name);
-          const res = await fetch("/api/tiff", { method: "POST", body: form });
+          const res = await fetch("/api/tiff/", { method: "POST", body: form });
           const json = await res.json();
           if (!res.ok || json.error) throw new Error(json.error ?? "Server conversion failed");
           finish(json.dataUrl as string, {
