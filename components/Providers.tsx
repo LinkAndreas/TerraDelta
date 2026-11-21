@@ -23,6 +23,8 @@ export default function Providers({ children }: { children: React.ReactNode }) {
   }, [theme]);
 
   useEffect(() => {
+    // The legal pages (/imprint/<lang>/, /privacy/<lang>/) declare their own language.
+    if (document.documentElement.hasAttribute("data-legal")) return;
     document.documentElement.setAttribute("lang", lang);
   }, [lang]);
 

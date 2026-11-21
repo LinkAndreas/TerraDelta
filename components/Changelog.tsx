@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { useI18n } from "@/lib/i18n";
+import { useScrollLock } from "@/lib/useScrollLock";
 import { CHANGELOG, type ChangelogEntry } from "@/lib/changelog";
 
 interface Props {
@@ -14,6 +15,7 @@ interface Props {
 // is what was actually shipped.
 export default function Changelog({ open, onClose }: Props) {
   const { t, lang } = useI18n();
+  useScrollLock(open);
 
   useEffect(() => {
     if (!open) return;
@@ -39,7 +41,7 @@ export default function Changelog({ open, onClose }: Props) {
   return (
     <div className="modal-backdrop" onClick={onClose}>
       <div
-        className="modal-panel"
+        className="modal-panel modal-panel--scroll"
         role="dialog"
         aria-modal="true"
         aria-label={t("changelog.heading")}
@@ -52,7 +54,7 @@ export default function Changelog({ open, onClose }: Props) {
           </button>
         </div>
 
-        <div className="modal-body" style={{ gap: 0, maxHeight: "62vh", overflowY: "auto" }}>
+        <div className="modal-body modal-body--scroll" style={{ gap: 0 }}>
           {CHANGELOG.map((entry) => (
             <section key={entry.version} className="changelog-entry">
               <div className="changelog-version">

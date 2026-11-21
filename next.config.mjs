@@ -3,6 +3,9 @@ const nextConfig = {
   reactStrictMode: true,
   // Emit a self-contained server bundle for small Docker images.
   output: "standalone",
+  // Pages end in a slash (/privacy/de/), like the developer's other sites. The API routes are
+  // called with a trailing slash too, so no request takes a redirect.
+  trailingSlash: true,
   webpack: (config) => {
     // @techstark/opencv-js (Emscripten) references Node core modules behind
     // runtime guards; stub them out for the browser bundle.

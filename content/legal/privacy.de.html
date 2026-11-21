@@ -1,0 +1,179 @@
+<p class="intro">
+  TerraDelta wird von <strong>{{developerName}}</strong> entwickelt und betrieben (nachfolgend „wir“). Diese
+  Datenschutzerklärung erläutert, welche personenbezogenen Daten verarbeitet werden, wenn du die Web-App TerraDelta
+  unter terra.linkandreas.de nutzt, im Einklang mit der Datenschutz-Grundverordnung (DSGVO).
+</p>
+
+<p class="summary">
+  <strong>Kurz gesagt:</strong> TerraDelta hat kein Konto, setzt keine Cookies und verwendet keine Analyse- oder
+  Tracking-Werkzeuge. Deine Luftbilder werden in deinem Browser ausgerichtet und in Bildausschnitte zerlegt. Erst wenn
+  du die Analyse startest, gehen diese Ausschnitte über unseren Server an die KI von Anthropic (Claude) in den USA.
+  TIFF-Dateien wandelt unser Server zuvor in ein Format um, das dein Browser anzeigen kann. Unser Server speichert
+  weder deine Bilder noch die Ergebnisse.
+</p>
+
+<h2 id="controller">1. Verantwortlicher</h2>
+<p>
+  Verantwortlich für die in dieser Erklärung beschriebenen Verarbeitungen personenbezogener Daten ist:<br />
+  {{developerBlock}}
+</p>
+
+<h2 id="no-collection">2. Kein Konto, keine Cookies, kein Tracking</h2>
+<ul>
+  <li>TerraDelta erfordert oder bietet kein Benutzerkonto und fragt nie nach deinem Namen, deiner E-Mail-Adresse oder anderen Kontaktdaten.</li>
+  <li>Die Website setzt keine Cookies.</li>
+  <li>Sie enthält keine Werbung und keine Analyse-, Tracking- oder Profiling-Werkzeuge.</li>
+  <li>Die Bildverarbeitung (OpenCV), die Beispielbilder und alle anderen Dateien werden von unserem eigenen Server ausgeliefert, und die Website nutzt die Schriften deines Geräts; dein Browser lädt nichts von Servern Dritter, etwa von Schrift-, Karten- oder Skript-CDNs.</li>
+</ul>
+
+<h2 id="hosting">3. Hosting und Auslieferung der Website</h2>
+<p>
+  Die Website läuft auf einem virtuellen Server, den wir bei Hostinger (Hostinger International Ltd., 61 Lordou
+  Vironos Street, 6023 Larnaka, Zypern) mieten; der Server steht in Frankfurt am Main, Deutschland. Ausgeliefert
+  wird sie über das Netzwerk von Cloudflare (Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA):
+  Jeder Abruf von terra.linkandreas.de läuft über Cloudflare, das die verschlüsselte HTTPS-Verbindung
+  bereitstellt, die Anfrage über einen gesicherten Tunnel an unseren Server weiterleitet und ihn vor Angriffen und
+  Überlastung schützt. Das gilt auch für die Bilder und Bildausschnitte, die dein Browser für die Umwandlung und die
+  Analyse an unseren Server sendet (Abschnitte 5 und 6).
+</p>
+<p>
+  Beim Aufruf der Website übermittelt dein Browser zwangsläufig technische Informationen, etwa deine IP-Adresse,
+  Datum und Uhrzeit des Abrufs, die aufgerufene Seite oder Datei, die zuvor besuchte Seite sowie Browsertyp und
+  -version. Cloudflare und unser Server verarbeiten diese Informationen ausschließlich, um die Website auszuliefern
+  und ihre Sicherheit und Stabilität zu gewährleisten (Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse ist
+  eine sichere, funktionierende Website). Der Server von TerraDelta schreibt keine Zugriffsprotokolle. Cloudflare
+  verarbeitet die Verbindungsdaten, um die Website auszuliefern und zu schützen, und kann deinen Browser zudem
+  bitten, fehlgeschlagene Verbindungen an Cloudflare zu melden (Network Error Logging).
+</p>
+<p>
+  Für die Domain linkandreas.de ist die E-Mail-Adressverschleierung (Email Obfuscation) von Cloudflare aktiv: Um
+  E-Mail-Adressen vor Spam-Bots zu schützen, schreibt Cloudflare die E-Mail-Links auf unseren Seiten bei der
+  Auslieferung um, und ein kleines Skript von Cloudflare, das von derselben Adresse wie die Seite geladen wird,
+  entschlüsselt sie in deinem Browser wieder. Dabei werden keine personenbezogenen Daten über die oben beschriebenen
+  Verbindungsdaten hinaus verarbeitet.
+</p>
+
+<h2 id="browser">4. Was in deinem Browser bleibt</h2>
+<p>Vieles verarbeitet TerraDelta <strong>lokal in deinem Browser</strong>:</p>
+<ul>
+  <li><strong>Bilder:</strong> JPEG-, PNG- und andere Bilddateien, die du hinzufügst, werden direkt in deinem Browser geöffnet und nicht hochgeladen (zu TIFF-Dateien siehe Abschnitt 5). Das Ausrichten der beiden Aufnahmen aufeinander und das Zerlegen in Bildausschnitte geschieht ebenfalls in deinem Browser. Die Bilder liegen nur im Arbeitsspeicher deines Browsers und sind verschwunden, wenn du die Seite neu lädst oder schließt.</li>
+  <li><strong>Suchbereich und DIM-Punkte:</strong> Ein gezeichneter Suchbereich sowie DIM-Punkte, die du eingibst oder aus einer CSV-Datei importierst, werden in deinem Browser verarbeitet. Nur die Beschreibungen und Bemerkungen der Punkte gehen als Hinweise mit in die Analyse (Abschnitt 6), ihre Koordinaten nicht.</li>
+  <li><strong>Bericht und Export:</strong> Ergebnisse, Bericht und Exporte (etwa PDF, Excel, CSV, KML oder ZIP) werden in deinem Browser erzeugt und direkt auf deinem Gerät gespeichert.</li>
+  <li><strong>Einstellungen:</strong> Gewählter Anbieter und gewähltes Modell, dein Anthropic-API-Schlüssel, Währung der Kostenschätzung, Analysetiefe, Sprache, helles oder dunkles Design sowie, ob du die Einführung gesehen hast, werden im lokalen Speicher deines Browsers (localStorage) gespeichert, damit sie beim nächsten Besuch noch da sind. Der API-Schlüssel liegt dort unverschlüsselt; nutze TerraDelta daher nur auf einem Gerät, dem du vertraust.</li>
+  <li><strong>Sprache:</strong> Rufst du das Impressum oder diese Erklärung ohne Sprachangabe auf, liest die Seite deine gespeicherte Sprache oder die Spracheinstellung deines Browsers, um dich zur passenden Sprachfassung weiterzuleiten; dabei wird nichts gespeichert oder übertragen.</li>
+</ul>
+<p>
+  Die Daten im lokalen Speicher werden nicht an uns übermittelt, und wir haben keinen Zugriff darauf; nur der
+  API-Schlüssel wird für die Analyse mitgesendet (Abschnitt 6). Das Speichern im lokalen Speicher ist unbedingt
+  erforderlich, um die von dir genutzte App mit deinen Einstellungen bereitzustellen (§ 25 Abs. 2 Nr. 2 TDDDG). Du
+  kannst es jederzeit löschen, indem du die Websitedaten dieser Seite in den Einstellungen deines Browsers entfernst.
+</p>
+
+<h2 id="tiff">5. Umwandlung von TIFF- und GeoTIFF-Dateien</h2>
+<p>
+  Viele Browser können TIFF-Dateien nicht anzeigen. Fügst du eine TIFF- oder GeoTIFF-Datei hinzu, sendet dein
+  Browser die vollständige Datei (bis 150 MB) an unseren Server. Er wandelt sie in ein JPEG-Bild mit höchstens 3000
+  Pixeln Kantenlänge um, liest bei GeoTIFFs die Georeferenzierung (Koordinatensystem und Ausdehnung) aus und sendet
+  beides an deinen Browser zurück. Die Datei wird dabei nur im Arbeitsspeicher des Servers verarbeitet, nicht auf
+  einen Datenträger geschrieben und mit dem Ende der Anfrage verworfen. Schlägt die Umwandlung fehl, versucht dein
+  Browser, die Datei selbst zu öffnen. Wir verarbeiten die Datei ausschließlich, um sie dir in TerraDelta anzuzeigen
+  (Art. 6 Abs. 1 lit. b DSGVO).
+</p>
+
+<h2 id="analysis">6. KI-Analyse mit Claude von Anthropic</h2>
+<p>
+  Die Erkennung der Veränderungen übernimmt das KI-Modell Claude von Anthropic. Dafür trägst du in den Einstellungen
+  deinen eigenen API-Schlüssel von Anthropic ein. Wenn du auf „Veränderungen erkennen“ klickst, sendet dein Browser für
+  jeden Bildbereich eine Anfrage an unseren Server, und unser Server leitet sie an die Programmierschnittstelle (API)
+  von Anthropic weiter. Jede Anfrage enthält:
+</p>
+<ul>
+  <li><strong>Bildausschnitte:</strong> denselben Ausschnitt aus beiden Aufnahmen, aufeinander ausgerichtet und verkleinert, als JPEG-Bild; im zweiten Schritt einen vergrößerten Ausschnitt um jede gefundene Veränderung.</li>
+  <li><strong>Angaben zur Analyse:</strong> das gewählte Modell, die Analysetiefe, die Sprache der Ergebnisse, ob Vegetation berücksichtigt werden soll, die Beschreibungen und Bemerkungen der DIM-Punkte in diesem Bereich sowie im zweiten Schritt Art, Beschreibung und Lage der zu prüfenden Veränderung.</li>
+  <li><strong>Deinen API-Schlüssel</strong>.</li>
+</ul>
+<p>
+  Unser Server gibt die Antwort von Anthropic an deinen Browser zurück und speichert weder die Bildausschnitte noch
+  die Ergebnisse noch deinen API-Schlüssel. Damit die Einstellungen die verfügbaren Modelle anzeigen können, fragt
+  unser Server sie zudem beim Öffnen der App und nach jeder Änderung des Schlüssels bei Anthropic ab; diese Anfrage
+  enthält nur den API-Schlüssel.
+</p>
+<p>
+  Die Anfragen laufen über dein Konto bei Anthropic. Dein Vertragspartner ist Anthropic Ireland, Limited, wenn du im
+  Europäischen Wirtschaftsraum, in der Schweiz oder im Vereinigten Königreich ansässig bist, sonst Anthropic, PBC
+  (USA). Anthropic verarbeitet die Daten nach deinem Vertrag mit Anthropic und seiner
+  <a href="https://www.anthropic.com/legal/privacy">Datenschutzerklärung</a>. Wir selbst haben keinen Vertrag mit
+  Anthropic; unser Server leitet deine Anfragen nur weiter. Luftbilder können personenbezogene Daten enthalten, etwa Grundstücke und Gebäude, die sich einer Person
+  zuordnen lassen; lade daher nur Bilder hoch, die du dafür verwenden darfst.
+</p>
+<p>
+  Wir verarbeiten diese Daten ausschließlich, um die von dir gestartete Analyse durchzuführen (Art. 6 Abs. 1 lit. b
+  DSGVO).
+</p>
+
+<h2 id="email">7. Kontakt per E-Mail</h2>
+<p>
+  Wenn du uns per E-Mail schreibst, verarbeiten wir deine E-Mail-Adresse, deine Nachricht und die darin enthaltenen
+  Angaben ausschließlich zur Beantwortung deiner Anfrage (Art. 6 Abs. 1 lit. b und f DSGVO) und löschen sie, sobald
+  sie nicht mehr erforderlich sind.
+</p>
+
+<h2 id="recipients">8. Empfänger und Dienstleister</h2>
+<p>
+  Wir verkaufen, vermieten oder teilen keine personenbezogenen Daten. Folgende Dienstleister verarbeiten Daten:
+</p>
+<ul>
+  <li><strong>Hostinger</strong> – Betrieb des virtuellen Servers (Abschnitt 3).</li>
+  <li><strong>Cloudflare</strong> – Auslieferung und Schutz der Website (Abschnitt 3).</li>
+  <li><strong>Anthropic</strong> – KI-Analyse der Bildausschnitte über dein eigenes Anthropic-Konto (Abschnitt 6).</li>
+</ul>
+
+<h2 id="transfers">9. Übermittlung in Drittländer</h2>
+<p>
+  Cloudflare, Inc. hat seinen Sitz in den USA, sodass personenbezogene Daten dort verarbeitet werden können; da
+  Cloudflare ein weltweites Netzwerk betreibt, können Verbindungsdaten auch in anderen Ländern außerhalb des
+  Europäischen Wirtschaftsraums verarbeitet werden. Cloudflare ist nach dem EU-US-Datenschutzrahmen (EU–U.S. Data
+  Privacy Framework) zertifiziert, für den die Europäische Kommission einen Angemessenheitsbeschluss erlassen hat
+  (Art. 45 DSGVO).
+</p>
+<p>
+  Anthropic kann die Bildausschnitte und Angaben aus Abschnitt 6 in den USA verarbeiten. Anthropic ist nicht nach
+  dem EU-US-Datenschutzrahmen zertifiziert. Grundlage für die Übermittlung ist dein Vertrag mit Anthropic, der dafür
+  die Standardvertragsklauseln der Europäischen Kommission vorsieht (Art. 46 Abs. 2 lit. c DSGVO).
+</p>
+
+<h2 id="retention">10. Speicherdauer</h2>
+<ul>
+  <li>Daten im lokalen Speicher deines Browsers bleiben auf deinem Gerät, bis du sie löschst.</li>
+  <li>TIFF-Dateien, Bildausschnitte, Ergebnisse und API-Schlüssel hält unser Server nur für die Dauer der jeweiligen Anfrage im Arbeitsspeicher.</li>
+  <li>Wie lange Anthropic Anfragen an seine API aufbewahrt, richtet sich nach den Bedingungen von Anthropic.</li>
+  <li>E-Mails löschen wir, sobald deine Anfrage erledigt ist, sofern keine gesetzlichen Aufbewahrungspflichten bestehen.</li>
+</ul>
+
+<h2 id="rights">11. Deine Rechte</h2>
+<p>
+  Nach der DSGVO hast du das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17),
+  Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen, die
+  auf berechtigten Interessen beruhen (Art. 21). Wende dich dazu einfach an uns. Da TerraDelta deine Einstellungen
+  auf deinem Gerät hält, kannst du sie dort jederzeit selbst einsehen und löschen.
+</p>
+
+<h2 id="authority">12. Beschwerderecht</h2>
+<p>
+  Du hast das Recht, dich bei einer Datenschutzaufsichtsbehörde zu beschweren (Art. 77 DSGVO), insbesondere in dem
+  EU-Mitgliedstaat deines gewöhnlichen Aufenthalts oder Arbeitsplatzes. Für uns zuständig ist der
+  Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg, Lautenschlagerstraße 20,
+  70173 Stuttgart.
+</p>
+
+<h2 id="changes">13. Änderungen dieser Erklärung</h2>
+<p>
+  Wir können diese Datenschutzerklärung anpassen, wenn sich TerraDelta oder rechtliche Anforderungen ändern. Die
+  aktuelle Fassung ist stets auf dieser Seite veröffentlicht, mit dem Datum ihres Inkrafttretens oben.
+</p>
+
+<h2 id="contact">14. Kontakt</h2>
+<p>
+  Bei Fragen zum Datenschutz oder zu dieser Erklärung erreichst du uns unter
+  <a href="mailto:{{privacyEmail}}">{{privacyEmail}}</a>.
+</p>

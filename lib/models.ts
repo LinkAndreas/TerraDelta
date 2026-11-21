@@ -18,8 +18,11 @@ export const PROVIDERS: Record<Provider, ProviderMeta> = {
     keyHint: "sk-ant-…",
     keysUrl: "https://console.anthropic.com/settings/keys",
     fetchModels: async (apiKey?: string) => {
+      // Without a key there is nothing to ask Anthropic for; skipping the call
+      // avoids a 500 from /api/models on every page load.
+      if (!apiKey) return [];
       try {
-        const res = await fetch("/api/models", {
+        const res = await fetch("/api/models/", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ provider: "anthropic", apiKey }),

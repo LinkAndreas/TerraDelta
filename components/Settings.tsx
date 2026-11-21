@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useScrollLock } from "@/lib/useScrollLock";
 import { PROVIDERS, type Provider } from "@/lib/models";
 import { useI18n, type StringKey } from "@/lib/i18n";
 import { EFFORT_LEVELS, SupportedModels, type Currency, type Effort } from "@/lib/types";
@@ -44,6 +45,8 @@ export default function Settings({
   const [testState, setTestState] = useState<"idle" | "testing" | "ok" | "error">("idle");
   const [testMsg, setTestMsg] = useState("");
 
+  useScrollLock(open);
+
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => {
@@ -62,7 +65,7 @@ export default function Settings({
     setTestState("testing");
     setTestMsg("");
     try {
-      const res = await fetch("/api/models", {
+      const res = await fetch("/api/models/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ provider, apiKey: keys[provider] }),
