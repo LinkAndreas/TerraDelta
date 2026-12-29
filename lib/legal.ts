@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
+import { SITE_URL } from "./site";
 
 // Settings, strings and content of the legal pages (/imprint/<lang>/ and /privacy/<lang>/).
 // Server-only: the pages are prerendered at build time, so the HTML in content/legal is read
@@ -16,7 +17,7 @@ export const LEGAL_LANG_NAMES: Record<LegalLang, string> = { de: "Deutsch", en: 
 export const isLegalLang = (code: string): code is LegalLang => (LEGAL_LANGS as readonly string[]).includes(code);
 
 export const legalSite = {
-  url: "https://terra.linkandreas.de",
+  url: SITE_URL,
   privacyEmail: "privacy@linkandreas.de",
   developer: {
     name: "Andreas Link",

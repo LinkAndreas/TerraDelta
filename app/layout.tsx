@@ -1,11 +1,29 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import Providers from "@/components/Providers";
+import { SITE_URL } from "@/lib/site";
+
+// German, like the server-rendered page (Providers starts in German).
+const title = "TerraDelta – Veränderungserkennung für Orthophotos";
+const description =
+  "Vergleiche zwei Orthophotos derselben Fläche: TerraDelta findet per KI neue und abgerissene Gebäude, Straßen und Landentwicklung. Mit Demo, Open Source.";
 
 export const metadata: Metadata = {
-  title: "TerraDelta — Orthophoto Change Analyzer",
-  description:
-    "TerraDelta detects and highlights semantic changes between two aerial orthophotos using AI.",
+  metadataBase: new URL(SITE_URL),
+  title,
+  description,
+  applicationName: "TerraDelta",
+  alternates: { canonical: "/" },
+  openGraph: {
+    siteName: "TerraDelta",
+    title,
+    description,
+    type: "website",
+    locale: "de_DE",
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Zwei Orthophotos derselben Fläche im Vergleich" }],
+  },
+  twitter: { card: "summary_large_image" },
+  robots: { index: true, "max-image-preview": "large" },
 };
 
 // Without this, mobile browsers assume a ~980px desktop-width layout and

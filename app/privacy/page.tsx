@@ -1,8 +1,12 @@
 import type { Metadata } from "next";
 import LanguageRedirect from "@/components/legal/LanguageRedirect";
-import { LEGAL_STRINGS } from "@/lib/legal";
+import { DEFAULT_LEGAL_LANG, LEGAL_STRINGS, legalPath } from "@/lib/legal";
 
-export const metadata: Metadata = { title: `${LEGAL_STRINGS.en.privacyTitle} – TerraDelta`, robots: { index: false } };
+export const metadata: Metadata = {
+  title: `${LEGAL_STRINGS.en.privacyTitle} – TerraDelta`,
+  robots: { index: false },
+  alternates: { canonical: legalPath("privacy", DEFAULT_LEGAL_LANG) },
+};
 
 export default function PrivacyRedirect() {
   return <LanguageRedirect page="privacy" />;
