@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import LegalDocumentPage from "@/components/legal/LegalDocumentPage";
-import { LEGAL_LANGS, LEGAL_STRINGS, isLegalLang, legalPath, legalSite, type LegalLang } from "@/lib/legal";
+import { DEFAULT_LEGAL_LANG, LEGAL_LANGS, LEGAL_STRINGS, isLegalLang, legalPath, legalSite, type LegalLang } from "@/lib/legal";
 
 type Props = { params: Promise<{ lang: string }> };
 
@@ -26,7 +26,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: t.imprintDescription,
     alternates: {
       canonical: `${legalSite.url}${legalPath("imprint", lang)}`,
-      languages: Object.fromEntries(LEGAL_LANGS.map((code) => [code, `${legalSite.url}${legalPath("imprint", code)}`])),
+      languages: {
+        ...Object.fromEntries(LEGAL_LANGS.map((code) => [code, `${legalSite.url}${legalPath("imprint", code)}`])),
+        "x-default": `${legalSite.url}${legalPath("imprint", DEFAULT_LEGAL_LANG)}`,
+      },
     },
   };
 }
